@@ -1,0 +1,44 @@
+# ==================== Remix 专属忽略规则 ====================
+# Remix 自动生成的编译/部署缓存
+.remix/
+remix-ide/
+.cache/
+.deps/
+.DS_Store  # Mac 系统隐藏文件
+
+# Solidity 编译产物
+artifacts/
+bin/
+build/
+out/
+*.bin
+*.abi
+*.dbg.json
+*.metadata.json
+*.solc-input.json
+
+# 测试/覆盖率报告
+coverage/
+*.lcov
+test-results/
+
+# 环境变量/敏感配置（如有）
+.env
+.env.local
+.env.*.local
+
+# Node.js 依赖（若使用 Remix + Hardhat/Truffle 混合开发）
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Git 无关文件
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Remix 在线编辑器临时文件
+*.bak
+*.tmp.sol

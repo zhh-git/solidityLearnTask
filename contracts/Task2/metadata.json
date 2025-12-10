@@ -1,0 +1,15 @@
+{
+  "name": "Girls image Art NFT #1",
+  "description": "明星女孩图片艺术NFT #1",
+  "image": "ipfs://bafkreiellhomwpcadimzclb4di5h65ovwmrd26a7k3pgk5tdemb3esroti",
+  "attributes": [
+    {
+      "trait_type": "风格",
+      "value": "女孩"
+    },
+    {
+      "trait_type": "明星",
+      "value": "章若楠"
+    }
+  ]
+}
